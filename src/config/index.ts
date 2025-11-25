@@ -15,7 +15,7 @@ export const SITE_CONFIG: SiteConfig = {
   socialLinks: [
     { text: "Github", href: "https://github.com/HaretEltaib" },
   ],
-  socialImage: "/zen-og.png",
+  socialImage: "/alejandro-small.png",
   canonicalURL: "https://astro-zen.vercel.app",
 };
 
@@ -42,7 +42,7 @@ export const SITE_CONTENT: SiteContent = {
     },
      {
       company: " course LLM & llamaindex ",
-      position: "مشارك",
+      position: " متدرب تطوير تطبيقات LLM",
       startDate: "Apr 2025",
       endDate: "",
       summary: [
